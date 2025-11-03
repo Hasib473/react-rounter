@@ -1,4 +1,5 @@
 
+import { Link, NavLink } from 'react-router'
 import './App.css'
 
 function App() {
@@ -28,11 +29,33 @@ function App() {
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
-      <li><a href='/mobiles'>Item 1</a></li>
+      <li><NavLink to='/mobiles'
+      className={({isActive}) =>
+      isActive ? "text-yellow-500 font-bold": "text-black"}
+      >Mobile</NavLink></li>
       <li>
-        <a href='/laptops'>Item 2</a>
+        <NavLink to='/laptops'
+        className={({isActive}) =>
+        isActive ? "text-yellow-500 font-bold": "text-black"}
+        >Laptop</NavLink>
       </li>
-      <li><a>Item 3</a></li>
+      <li><NavLink to='/'
+      className={({isActive}) =>
+      isActive ? "text-yellow-500 font-bold": "text-black"}
+      >Home</NavLink></li>
+
+        <li><NavLink to='/Users'
+      className={({isActive}) =>
+      isActive ? "text-yellow-500 font-bold": "text-black"}
+      >Users</NavLink></li>
+        <li><NavLink to='/Users5'
+      className={({isActive}) =>
+      isActive ? "text-yellow-500 font-bold": "text-black"}
+      >Users5</NavLink></li>
+        <li><NavLink to='/Posts'
+      className={({isActive}) =>
+      isActive ? "text-yellow-500 font-bold": "text-black"}
+      >Post</NavLink></li>
     </ul>
   </div>
   <div className="navbar-end">
